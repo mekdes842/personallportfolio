@@ -1,0 +1,192 @@
+
+/* Basic website style */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e9;
+    color: #222;
+    line-height: 1.6;
+}
+
+.wrap {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Navigation */
+.site-header {
+    border-bottom: 1px solid #ddd;
+}
+
+.topline, .site-nav {
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.brand span, .eyebrow {
+    color: coral;
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: coral;
+}
+
+/* Headings */
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 45px;
+}
+
+p {
+    color: #666;
+}
+
+/* Home page */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background: coral;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px 5px 10px 0;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Sections */
+.content-section, .closing-section,
+.editorial-grid, .contact-layout,
+.page-intro, .split-section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.dark-band, .site-footer, .quote-band {
+    background: #222;
+    color: white;
+    padding: 30px;
+}
+
+.dark-band p, .site-footer p {
+    color: white;
+}
+
+/* Grids */
+.project-card, .contact-layout,
+.embed-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.project-card img {
+    width: 100%;
+    height: auto;
+}
+
+.value-grid, .topic-grid,
+.achievement-grid, .resource-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Forms and tables */
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Media */
+img, video, iframe {
+    max-width: 100%;
+}
+
+.media-panel {
+    padding: 20px;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Mobile screens */
+@media (max-width: 700px) {
+    .hero, .project-card, .contact-layout,
+    .embed-layout, .editorial-grid,
+    .page-intro, .split-section {
+        grid-template-columns: 1fr;
+    }
+
+    .value-grid, .topic-grid,
+    .achievement-grid, .resource-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .site-nav, .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+}
